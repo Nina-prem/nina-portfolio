@@ -40,6 +40,7 @@ function typeRole() {
 }
 
 // Gallery slider, thumbnails, autoplay, and lightbox
+// Update filenames below if you rename files in ./images/
 const galleryItems = [
   { src: "./images/dashboard.png", title: "Dashboard Design" },
   { src: "./images/logo-employ.jpeg", title: "Project Logo" },
@@ -278,10 +279,21 @@ document.addEventListener("DOMContentLoaded", () => {
   const splashScreen = document.getElementById("splashScreen");
   if (splashScreen) {
     const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReduced || sessionStorage.getItem("ninaSplashShown")) {
+    let alreadyShown = false;
+    try {
+      alreadyShown = Boolean(sessionStorage.getItem("ninaSplashShown"));
+    } catch (err) {
+      alreadyShown = false;
+    }
+
+    if (prefersReduced || alreadyShown) {
       splashScreen.classList.add("is-hidden");
     } else {
-      sessionStorage.setItem("ninaSplashShown", "true");
+      try {
+        sessionStorage.setItem("ninaSplashShown", "true");
+      } catch (err) {
+        // Ignore storage errors in restricted browsing modes
+      }
       setTimeout(() => {
         splashScreen.classList.add("is-hidden");
       }, 850);
