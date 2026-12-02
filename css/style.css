@@ -1,15 +1,12 @@
-
-
-
-
-
-
 :root {
-    --coffee-bg:#5c3d2e;
-    --coffee-card: #fdf8f3;
-    --coffee-dark: #261b15;
+   
+  --coffee-bg: #241812;     /* Deep dark coffee brown background */
+  --coffee-card: #38261e;   /* Slight warm brown card surface */
+  --coffee-border: #543b2e; /* Subtle brown border for card definition */
+  --coffee-text: #f3e7dc;   /* Soft warm cream text for clear readability */
+  --coffee-muted: #cbb5a3;  /* Muted tan-brown for secondary text */
+  --coffee-accent: #c68b59; /* Warm caramel accent for links/buttons */
     --coffee-roast: #33251e;
-    --coffee-accent: #7f4f24;
     --coffee-accent-deep: #582f0e;
     --coffee-latte: #ddb892;
     --coffee-cream: #f5ebe0;
