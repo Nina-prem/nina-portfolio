@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nina | Laravel &amp; PHP Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    #goal .block-surface {
+      background: linear-gradient(160deg, #33251e 0%, #261b15 100%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 24px;
+      padding: 2.5rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #goal .goal-media {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+
+    #goal .goal-media img {
+      width: 100%;
+      max-width: 780px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+    }
+  </style>
+</head>
+<body>
+  <div id="scrollProgress" aria-hidden="true"></div>
+  <div class="bg-orb orb-coral"></div>
+  <div class="bg-orb orb-teal"></div>
+
+  <header class="nav" id="siteNav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="logo">Nina<span>.</span></a>
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#goal">Goal</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-box">
+          <div class="hero-content">
+            <span class="badge">
+              <span class="status-dot" aria-hidden="true"></span>OPEN TO LARAVEL &amp; FULL-STACK ROLES
+            </span>
+
+            <h1>
+              Hello, I'm <span class="highlight">Nina</span> <span class="hero-wave" aria-hidden="true">👋</span>
+            </h1>
+
+            <h2 class="developer-title">
+              I'm a <span id="typing-text"></span><span class="cursor">|</span>
+            </h2>
+
+            <p class="hero-text">
+              I am a daily learner and passionate Laravel developer focused on building practical,
+              scalable, and user-friendly web applications with modern technologies, OOP
+              principles, API integrations, and Git workflows.
+            </p>
+
+            <div class="hero-skills">
+              <span>PHP</span>
+              <span>Laravel</span>
+              <span>MySQL</span>
+              <span>JavaScript</span>
+              <span>C#</span>
+              <span>Java</span>
+              <span>OOP</span>
+              <span>API Integration</span>
+              <span>Git</span>
+            </div>
+
+            <div class="btn-group">
+              <a href="#projects" class="btn-coral">Explore Projects</a>
+              <a href="#contact" class="btn-outline">Contact Me</a>
+            </div>
+          </div>
+
+          <aside class="profile-card" aria-label="Developer profile summary">
+            <div class="profile-card-top">
+              <span>nina.portfolio.php</span>
+              <span>2026</span>
+            </div>
+            <div><span class="c-key">'developer'</span>   =&gt; <span class="c-str">'Nina'</span>,</div>
+            <div><span class="c-key">'mindset'</span>     =&gt; <span class="c-str">'Daily Learner &amp; Passionate Coder'</span>,</div>
+            <div><span class="c-key">'focus'</span>       =&gt; <span class="c-str">'Laravel &amp; PHP Web Apps'</span>,</div>
+            <div><span class="c-key">'languages'</span>   =&gt; <span class="c-str">['PHP', 'C#', 'Java', 'JS']</span>,</div>
+            <div><span class="c-key">'core_skills'</span> =&gt; <span class="c-str">['OOP', 'API Integration', 'Git']</span>,</div>
+            <div><span class="c-key">'internship'</span>  =&gt; <span class="c-acc">'Limenzy Technology, Cyberpark (Jan – May 2025, 4 mos)'</span>,</div>
+            <div><span class="c-key">'goal'</span>        =&gt; <span class="c-str">'Useful Tech for Future Generations'</span>,</div>
+            <div><span class="c-key">'degrees'</span>     =&gt; <span class="c-str">['M.Com', 'PGDCA']</span>,</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Skills -->
+    <section id="about" class="block">
+      <div class="wrap">
+        <div class="block-surface about-stack">
+          <div class="panel">
+            <span class="eyebrow">About Me</span>
+            <h2>
+              Practical &amp;
+              <span class="hl-yellow">Web Apps</span>
+              <span class="hl-white">User-Friendly</span>
+            </h2>
+            <p class="panel-lead">
+              I am a daily learner and passionate about coding, with a strong foundation in
+              Laravel, PHP, C#, Java, and OOP principles. After completing a 4-month internship at
+              Limenzy Technology at Cyberpark (Jan – May 2025), I love turning ideas into clean,
+              practical web applications using database design, API integrations, AI tools, and
+              Git version control.
+            </p>
+
+            <div class="about-preview">
+              <img
+                src="./images/userfriendly.png"
+                alt="Full-Stack Laravel & AI Architecture Illustration"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Goal & Vision -->
+    <section id="goal" class="block">
+      <div class="wrap">
+        <div class="block-surface">
+          <div class="goal-media">
+            <img
+              src="./images/goal1.png"
+              alt="Goal and Vision - Building Useful Tech for Future Generations"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="block">
+      <div class="wrap">
+        <div class="block-surface">
+          <div class="poster-container">
+            <div class="poster-header">
+              <div>
+                <span class="eyebrow">Visual Overview</span>
+                <h2 class="poster-title">
+                  Experience &amp;
+                  <span class="hl-white">Career</span>
+                  <span class="hl-yellow">Qualifications</span>
+                </h2>
+              </div>
+              <span class="tag-coral poster-hint">Click to Expand</span>
+            </div>
+
+            <p class="panel-lead">
+              Completed a 4-month internship at Limenzy Technology, Cyberpark (Jan – May 2025),
+              working on PHP and Laravel applications across 5+ projects alongside M.Com and PGDCA
+              qualifications.
+            </p>
+
+            <div class="poster-frame" style="max-width: 520px; margin: 0 auto;">
+              <img
+                src="./images/portfolioimage.png"
+                alt="Nina - Experience & Education Infographic Poster: Limenzy Technology Cyberpark, Kozhikode, Jan – May 2025, 5+ Projects, M.Com, PGDCA"
+                class="poster-img open-airline-lightbox"
+                style="width: 100%; height: auto; display: block; margin: 0 auto;"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="block">
+      <div class="wrap">
+        <div class="block-surface">
+          <div class="block-head">
+            <span class="eyebrow">Projects</span>
+            <h2>
+              Featured
+              <span class="hl-white">Laravel</span>
+              <span class="hl-yellow">Applications</span>
+            </h2>
+          </div>
+
+          <div class="projects-grid">
+            <article class="proj-card">
+              <span class="tag-coral">Laravel • MySQL • JS • AI</span>
+              <h3>Happy Wings Endeavor Airways</h3>
+              <p>Airline management and passenger booking application built with Laravel.</p>
+            </article>
+
+            <article class="proj-card">
+              <span class="tag-teal">HTML • CSS • Laravel</span>
+              <h3>Interview Preparation Guide</h3>
+              <p>A learning platform for HTML, CSS, and Laravel interview preparation.</p>
+            </article>
+
+            <article class="proj-card">
+              <span class="tag-amber">Laravel • MySQL • JS • Gemini AI</span>
+              <h3>Student Assistant AI</h3>
+              <p>AI-powered student assistant chatbot built with Laravel, MySQL, JavaScript, and Gemini AI.</p>
+            </article>
+
+            <article class="proj-card">
+              <span class="tag-teal">Laravel • Gemini AI • LinkedIn</span>
+              <h3>Laravel Visual Study Notes</h3>
+              <p>AI-generated visual study guides and architecture infographics built with Gemini AI and shared on LinkedIn to help upcoming developers master Laravel concepts.</p>
+            </article>
+
+            <article class="proj-card">
+              <span class="tag-amber">Laravel • MySQL • JS</span>
+              <h3>Simple ERP</h3>
+              <p>A practical Enterprise Resource Planning web application developed with Laravel to manage essential business operations through a centralized dashboard.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Gallery -->
+    <section class="block" id="gallery">
+      <div class="wrap">
+        <div class="block-surface gallery-section">
+          <div class="gallery-heading">
+            <span class="eyebrow">05 / MY SHOWCASE</span>
+            <h2>
+              Visual
+              <span class="hl-white">Project</span>
+              <span class="hl-yellow">Gallery</span>
+            </h2>
+            <p>A closer look at my development work and creative projects.</p>
+          </div>
+
+          <div class="gallery-slider">
+            <div class="main-gallery">
+              <img id="mainGalleryImage" src="./images/dashboard.png" alt="Dashboard Design">
+
+              <div class="gallery-overlay">
+                <span id="imageNumber">01 / 06</span>
+                <h3 id="imageTitle">Dashboard Design</h3>
+              </div>
+
+              <button type="button" class="gallery-arrow prev" id="prevGallery" aria-label="Previous image">
+                &#10094;
+              </button>
+
+              <button type="button" class="gallery-arrow next" id="nextGallery" aria-label="Next image">
+                &#10095;
+              </button>
+            </div>
+
+            <div class="gallery-controls">
+              <button type="button" id="playButton">⏸ Pause</button>
+              <span>EXPLORE MY WORK</span>
+              <button type="button" id="fullViewButton">⛶ Full View</button>
+            </div>
+
+            <div class="gallery-thumbnails" id="galleryThumbnails">
+              <button type="button" class="thumb active" data-index="0">
+                <img src="./images/dashboard.png" alt="Dashboard">
+              </button>
+              <button type="button" class="thumb" data-index="1">
+                <img src="./images/logo-employ.jpeg" alt="Project logo">
+              </button>
+              <button type="button" class="thumb" data-index="2">
+                <img src="./images/Screenshot_20260722_154233%20(1).jpg" alt="Web application">
+              </button>
+              <button type="button" class="thumb" data-index="3">
+                <img src="./images/Screenshot_20260729_104632%20(1).jpg" alt="Development project">
+              </button>
+              <button type="button" class="thumb" data-index="4">
+                <img src="./images/Screenshot_20260722_154247.jpg" alt="Project interface">
+              </button>
+              <button type="button" class="thumb" data-index="5">
+                <img src="./images/events.png" alt="Laravel Queues Visual Notes">
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Live Portfolio Links -->
+    <section id="contact" class="block">
+      <div class="wrap">
+        <div class="block-surface">
+          <div class="contact-flex">
+            <div>
+              <span class="eyebrow">Portfolio &amp; Contact</span>
+              <h2>
+                Connect
+                <span class="hl-white">Direct</span>
+                <span class="hl-yellow">With Nina</span>
+              </h2>
+              <div class="contact-list">
+                <a href="mailto:nainapremraj@gmail.com">📧 nainapremraj@gmail.com</a>
+                <a href="https://www.linkedin.com/in/nina-p-676998250" target="_blank" rel="noopener">💼 LinkedIn</a>
+                <a href="https://github.com/Nina-prem" target="_blank" rel="noopener">🐙 GitHub</a>
+                <a href="https://nina-prem.github.io/nina-portfolio/" target="_blank" rel="noopener">🌐 Live Website</a>
+              </div>
+            </div>
+
+            <a href="mailto:nainapremraj@gmail.com" class="btn-coral">Email Nina</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full Screen Image View -->
+  <div class="gallery-lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer">
+    <button type="button" class="gallery-close" id="closeGallery" aria-label="Close gallery">
+      &times;
+    </button>
+
+    <button type="button" class="gallery-arrow lightbox-arrow lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+      &#10094;
+    </button>
+
+    <img id="lightboxImage" src="./images/dashboard.png" alt="Gallery preview">
+
+    <button type="button" class="gallery-arrow lightbox-arrow lightbox-next" id="lightboxNext" aria-label="Next image">
+      &#10095;
+    </button>
+  </div>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Nina</p>
+      <a href="#top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
