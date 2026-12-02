@@ -522,21 +522,26 @@ h2 {
     color: var(--muted);
     font-size: .95rem;
 }
+#about .about-preview {
+      width: 100%;
+      margin-top: 1.5rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
 
-.about-preview {
-    margin-top: 1.15rem;
-    border-radius: 14px;
-    overflow: hidden;
-    border: 1px solid var(--line);
-    background: #e6ccb2;
-}
+    #about .about-preview img {
+      width: 100% !important;
+      max-width: 380px !important;
+      height: auto !important;
+      max-height: none !important;
+      display: block !important;
+      margin: 0 auto;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+    }
 
-.about-preview img {
-    width: 100%;
-    max-height: 380px;
-    object-fit: cover;
-    display: block;
-}
 
 /* GOAL SECTION (Coffee Brown Theme) */
 
