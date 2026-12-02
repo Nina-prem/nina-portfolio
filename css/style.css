@@ -1,22 +1,30 @@
-:root {
-   
-  --coffee-bg: #241812;     /* Deep dark coffee brown background */
-  --coffee-card: #38261e;   /* Slight warm brown card surface */
-  --coffee-border: #543b2e; /* Subtle brown border for card definition */
-  --coffee-text: #f3e7dc;   /* Soft warm cream text for clear readability */
-  --coffee-muted: #cbb5a3;  /* Muted tan-brown for secondary text */
-  --coffee-accent: #c68b59; /* Warm caramel accent for links/buttons */
-    --coffee-roast: #33251e;
-    --coffee-accent-deep: #582f0e;
-    --coffee-latte: #ddb892;
-    --coffee-cream: #f5ebe0;
-    --white: #24160f;
-    --muted: #5c4033;
-    --line: rgba(88, 47, 14, .16);
-    --border: var(--line);
-    --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
-}
 
+   :root {
+  /* Surfaces */
+  --coffee-bg: #241812;           /* Deep dark coffee brown background */
+  --coffee-card: #38261e;         /* Warm brown card surface */
+  --coffee-roast: #33251e;        /* Rich dark roast secondary surface */
+  --coffee-surface-dark: #24160f; /* Deep espresso shadow/surface (replaces dark --white) */
+
+  /* Typography */
+  --coffee-text: #f3e7dc;         /* Soft warm cream primary text */
+  --coffee-muted: #bfa38a;        /* Warm tan secondary text with readable contrast */
+  --coffee-cream: #f5ebe0;        /* Light cream highlight text */
+  --coffee-latte: #ddb892;        /* Soft latte accent text/highlights */
+  --muted: #5c4033;               /* Dark muted tone for light surfaces */
+
+  /* Accents */
+  --coffee-accent: #c68b59;       /* Warm caramel accent for links & buttons */
+  --coffee-accent-deep: #582f0e;  /* Deep roasted espresso accent */
+
+  /* Borders & Dividers */
+  --coffee-border: #543b2e;       /* Subtle border for card definition */
+  --line: rgba(88, 47, 14, 0.16); /* Soft hairline divider */
+  --border: var(--line);
+
+  /* Motion */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
 *,
 *::before,
 *::after {
