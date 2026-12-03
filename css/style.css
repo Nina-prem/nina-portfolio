@@ -30,17 +30,16 @@
   /* Motion */
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
-
 .profile-card {
-  background: linear-gradient(160deg, var(--coffee-card) 0%, var(--coffee-surface-dark) 100%);
-  color: var(--coffee-text);
-  border: 1px solid var(--coffee-border);
+  background: linear-gradient(165deg, #422a1f 0%, #311e15 100%);
+  color: #f5ebe0; /* Warm cream base text */
+  border: 1px solid #543b2e;
   border-radius: 16px;
-  padding: 1.4rem 1.5rem;
+  padding: 1.4rem 1.6rem;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.82rem;
-  line-height: 1.75;
-  box-shadow: 0 14px 32px rgba(36, 22, 15, 0.22);
+  line-height: 1.8;
+  box-shadow: 0 16px 36px rgba(36, 22, 15, 0.35);
   overflow-x: auto;
 }
 
@@ -49,24 +48,32 @@
   justify-content: space-between;
   align-items: center;
   padding-bottom: 0.75rem;
-  margin-bottom: 0.85rem;
-  border-bottom: 1px solid var(--coffee-border);
-  color: var(--coffee-muted);
-  font-size: 0.75rem;
+  margin-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(245, 235, 224, 0.12);
+  color: #bfa38a; /* Warm tan header text */
+  font-size: 0.76rem;
 }
 
 .c-key {
-  color: var(--coffee-latte);
+  color: #ddb892; /* Soft latte accent for keys */
+  font-weight: 500;
 }
 
 .c-str {
-  color: var(--coffee-cream);
+  color: #f5ebe0; /* Soft warm cream highlight for strings */
 }
 
 .c-acc {
-  color: var(--coffee-accent);
+  color: #e6b183; /* Warm caramel accent for highlights */
   font-weight: 500;
 }
+
+/* For punctuation arrows "=>" and brackets */
+.profile-card span:not([class]),
+.profile-card div {
+  color: #d4a373;
+}
+
 
 /* 3. Responsive fix so the card stacks cleanly on mobile */
 @media (max-width: 860px) {
