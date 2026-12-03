@@ -435,7 +435,7 @@ h1 {
 
 .profile-card {
     background: linear-gradient(155deg, var(--coffee-roast), var(--coffee-dark));
-    color: var(--coffee-cream);
+     color: var(--coffee-accent-deep);
     border-radius: 20px;
     padding: 1.5rem;
     font-family: "JetBrains Mono", monospace;
@@ -566,6 +566,7 @@ h2 {
 
 .panel-lead {
     margin-top: .65rem;
+    color: var(--coffee-accent-deep);
 }
 
 .panel p {
@@ -574,7 +575,7 @@ h2 {
 }
 #about .about-preview {
       width: 100%;
-   color: var(--coffee-cream);
+    color: var(--coffee-accent-deep);
       margin-top: 1.5rem;
       display: flex;
       justify-content: center;
