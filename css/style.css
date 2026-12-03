@@ -509,6 +509,7 @@ h1 {
 
 .block-head {
     margin-bottom: 1.4rem;
+    color: var(--coffee-accent-deep);
 }
 
 .eyebrow {
@@ -562,6 +563,7 @@ h2 {
 
 .panel h2 {
     margin-bottom: .65rem;
+    color: var(--coffee-accent-deep);
 }
 
 .panel-lead {
