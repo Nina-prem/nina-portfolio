@@ -596,7 +596,31 @@ h2 {
       border: 1px solid rgba(255, 255, 255, 0.12);
       box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
     }
+/* FORCE VISIBILITY IN ABOUT SECTION */
+#about .panel {
+  background: #f5ebe0 !important;
+  color: #3b2313 !important;
+}
 
+#about .panel:hover {
+  background: #fffdfb !important;
+}
+
+#about .panel h2 {
+  color: #3b2313 !important;
+}
+
+#about .panel .hl-white,
+#about .panel .hl-yellow {
+  background: #24160f !important;
+}
+
+#about .panel .panel-lead,
+#about .panel p {
+  color: #3b2313 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
 
 /* GOAL SECTION (Coffee Brown Theme) */
 
