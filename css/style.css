@@ -672,7 +672,6 @@ h2 {
 }
 
 /* EXPERIENCE POSTER */
-
 #experience .block-surface {
     padding: clamp(1.1rem, 2.5vw, 1.65rem);
 }
@@ -689,14 +688,14 @@ h2 {
 .poster-title {
     font-size: clamp(1.2rem, 2vw, 1.55rem);
     line-height: 1.2;
-    color:  var(--coffee-cream);
+    color: var(--coffee-accent-deep);
 }
 
 .poster-hint {
     font-family: "JetBrains Mono", monospace;
     font-size: .68rem;
     padding: .2rem .55rem;
-        color: var(--coffee-accent-deep);
+    color: var(--coffee-accent-deep);
 }
 
 .poster-frame {
@@ -722,6 +721,7 @@ h2 {
     cursor: pointer;
     border-radius: 9px;
 }
+
 
 /* PROJECTS + ORBIT RING + GENTLE UPWARD DRIFT */
 
