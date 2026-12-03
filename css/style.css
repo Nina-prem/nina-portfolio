@@ -1210,3 +1210,63 @@ h2 {
 .profile-card .c-acc {
   color: #e6b183 !important;
 }
+
+
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* =========================================
+   PROFILE CARD LIGHT TEXT OVERRIDES
+   ========================================= */
+.profile-card {
+  background: linear-gradient(165deg, #422a1f 0%, #311e15 100%) !important;
+  color: #f5ebe0 !important;
+  border: 1px solid #543b2e !important;
+}
+
+.profile-card-top {
+  color: #bfa38a !important;
+  border-bottom-color: rgba(245, 235, 224, 0.14) !important;
+}
+
+.profile-card .c-key {
+  color: #ddb892 !important;
+}
+
+.profile-card .c-str {
+  color: #f5ebe0 !important;
+}
+
+.profile-card .c-acc {
+  color: #e6b183 !important;
+}
+
+/* =========================================
+   MOBILE IMAGE VISIBILITY & SIZE FIX
+   ========================================= */
+@media (max-width: 600px) {
+  #about .about-preview {
+    width: 100% !important;
+    display: block !important;
+  }
+
+  #about .about-preview img,
+  #goal .goal-media img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    display: block !important;
+    margin: 0 auto !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+}
