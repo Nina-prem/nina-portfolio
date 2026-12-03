@@ -30,51 +30,33 @@
   /* Motion */
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
+
+
+/* =========================================
+   PROFILE CARD LIGHT TEXT OVERRIDES
+   ========================================= */
 .profile-card {
-  background: linear-gradient(165deg, #422a1f 0%, #311e15 100%);
-  color: #f5ebe0; /* Warm cream base text */
-  border: 1px solid #543b2e;
-  border-radius: 16px;
-  padding: 1.4rem 1.6rem;
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.82rem;
-  line-height: 1.8;
-  box-shadow: 0 16px 36px rgba(36, 22, 15, 0.35);
-  overflow-x: auto;
+  background: linear-gradient(165deg, #422a1f 0%, #311e15 100%) !important;
+  color: #f5ebe0 !important;
+  border: 1px solid #543b2e !important;
 }
 
 .profile-card-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-bottom: 0.75rem;
-  margin-bottom: 0.9rem;
-  border-bottom: 1px solid rgba(245, 235, 224, 0.12);
-  color: #bfa38a; /* Warm tan header text */
-  font-size: 0.76rem;
+  color: #bfa38a !important;
+  border-bottom-color: rgba(245, 235, 224, 0.14) !important;
 }
 
-.c-key {
-  color: #ddb892; /* Soft latte accent for keys */
-  font-weight: 500;
+.profile-card .c-key {
+  color: #ddb892 !important;
 }
 
-.c-str {
-  color: #f5ebe0; /* Soft warm cream highlight for strings */
+.profile-card .c-str {
+  color: #f5ebe0 !important;
 }
 
-.c-acc {
-  color: #e6b183; /* Warm caramel accent for highlights */
-  font-weight: 500;
+.profile-card .c-acc {
+  color: #e6b183 !important;
 }
-
-/* For punctuation arrows "=>" and brackets */
-.profile-card span:not([class]),
-.profile-card div {
-  color: #d4a373;
-}
-
-
 /* 3. Responsive fix so the card stacks cleanly on mobile */
 @media (max-width: 860px) {
   .hero-box {
