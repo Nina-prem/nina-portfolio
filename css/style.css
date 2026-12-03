@@ -1,5 +1,8 @@
 
    :root {
+      
+  --coffee-dark: #24160f;
+  /* ...keep your existing variables... */
   /* Surfaces */
       --coffee-dark: #1c120d;
   --white: #ffffff;
@@ -554,13 +557,11 @@ h2 {
     padding: 1.35rem;
     transition: .3s var(--ease-spring);
 }
-
 .panel:hover {
     transform: translateY(-4px);
     border-color: var(--coffee-accent);
     background: #fffdfb;
 }
-
 .panel h2 {
     margin-bottom: .65rem;
     color: var(--coffee-accent-deep);
@@ -570,11 +571,11 @@ h2 {
     margin-top: .65rem;
     color: var(--coffee-accent-deep);
 }
-
 .panel p {
-    color: var(--coffee-text);
+    color: var(--coffee-accent-deep);
     font-size: .95rem;
 }
+
 #about .about-preview {
       width: 100%;
     color: var(--coffee-accent-deep);
