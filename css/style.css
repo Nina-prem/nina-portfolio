@@ -574,6 +574,7 @@ h2 {
 }
 #about .about-preview {
       width: 100%;
+   color: var(--coffee-cream);
       margin-top: 1.5rem;
       display: flex;
       justify-content: center;
@@ -660,7 +661,7 @@ h2 {
 .poster-title {
     font-size: clamp(1.2rem, 2vw, 1.55rem);
     line-height: 1.2;
-    color: var(--white);
+    color:  var(--coffee-cream);
 }
 
 .poster-hint {
