@@ -696,7 +696,7 @@ h2 {
     font-family: "JetBrains Mono", monospace;
     font-size: .68rem;
     padding: .2rem .55rem;
-    color:  var(--coffee-cream);
+        color: var(--coffee-accent-deep);
 }
 
 .poster-frame {
