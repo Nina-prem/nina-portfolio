@@ -879,16 +879,16 @@ h2 {
     opacity: 0;
     transform: scale(.97);
 }
-
 .gallery-overlay {
     position: absolute;
     bottom: 0;
     left: 0;
     width: 100%;
-    padding: 50px 22px 18px;
-    background: linear-gradient(transparent, rgba(38, 27, 21, .92));
+    padding: 56px 22px 18px;
+    background: linear-gradient(transparent, rgba(36, 22, 15, .85));
     pointer-events: none;
 }
+
 
 .gallery-overlay span {
     color: #e6ccb2;
