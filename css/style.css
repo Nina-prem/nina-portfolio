@@ -574,17 +574,20 @@ h2 {
       align-items: center;
     }
 
-    #about .about-preview img {
-      width: 100% !important;
-      max-width: 380px !important;
-      height: auto !important;
-      max-height: none !important;
-      display: block !important;
-      margin: 0 auto;
-      border-radius: 16px;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
-    }
+
+#about .about-preview img {
+  width: 100% !important;
+  max-width: 460px !important; /* Increased from 380px for a slightly larger look */
+  height: auto !important;
+  max-height: none !important;
+  display: block !important;
+  margin: 0 auto;
+  border-radius: 20px; /* Slightly larger radius to match the bigger scale */
+  border: 1px solid rgba(88, 47, 14, 0.16); /* Warm coffee tone border */
+  box-shadow: 0 16px 36px rgba(38, 27, 21, 0.22); /* Smooth, rich shadow */
+}
+ 
+
 /* FORCE VISIBILITY IN ABOUT SECTION */
 #about .panel {
   background: #f5ebe0 !important;
