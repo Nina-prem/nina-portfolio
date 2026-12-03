@@ -577,7 +577,7 @@ h2 {
 
 #about .about-preview img {
   width: 100% !important;
-  max-width: 460px !important; /* Increased from 380px for a slightly larger look */
+  max-width: 760px !important; /* Increased from 380px for a slightly larger look */
   height: auto !important;
   max-height: none !important;
   display: block !important;
