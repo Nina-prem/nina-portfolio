@@ -569,7 +569,7 @@ h2 {
 }
 
 .panel p {
-    color: var(--muted);
+    color: var(--coffee-text);
     font-size: .95rem;
 }
 #about .about-preview {
