@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+   <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -8,34 +8,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <style>
-    #goal .block-surface {
-      background: linear-gradient(160deg, #33251e 0%, #261b15 100%);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 24px;
-      padding: 2.5rem;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    #goal .goal-media {
-      width: 100%;
-      display: flex;
-      justify-content: center;
-    }
-
-    #goal .goal-media img {
-      width: 100%;
-      max-width: 780px;
-      height: auto;
-      display: block;
-      margin: 0 auto;
-      border-radius: 16px;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
-    }
-  </style>
 </head>
 <body>
   <div id="scrollProgress" aria-hidden="true"></div>
@@ -47,6 +19,7 @@
       <a href="#top" class="logo">Nina<span>.</span></a>
       <nav class="nav-menu" aria-label="Primary navigation">
         <a href="#about">About</a>
+        <a href="#profile-breakdown">Breakdown</a>
         <a href="#goal">Goal</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
@@ -57,14 +30,50 @@
   </header>
 
   <main id="top">
-    <!-- Hero -->
-    <section class="hero">
+    <!-- Hero / Introduction -->
+    <section class="hero" aria-label="Introduction">
       <div class="wrap">
         <div class="hero-box">
+          <!-- Vision & Interests Box (in front of profile content) -->
+          <aside class="vision-box" aria-label="Vision and Interests">
+            <div class="vision-box-head">
+              <div>
+                <span class="vision-box-eyebrow">Direction &amp; Focus</span>
+                <h3 class="vision-box-title">Vision &amp; Interests</h3>
+              </div>
+              <span class="vision-box-tag">2027 Goals</span>
+            </div>
+
+            <ul class="vision-list">
+              <li class="vision-item">
+                <div class="vision-item-title">🤖 AI-Driven Companies &amp; Products</div>
+                <p class="vision-item-desc">Building practical, API-connected web workflows powered by modern AI.</p>
+              </li>
+              <li class="vision-item">
+                <div class="vision-item-title">🎓 EdTech &amp; Developer Education</div>
+                <p class="vision-item-desc">Creating accessible learning tools that simplify backend and full-stack concepts.</p>
+              </li>
+              <li class="vision-item">
+                <div class="vision-item-title">📘 Study Notes &amp; Visual Guides</div>
+                <p class="vision-item-desc">Structuring clear Laravel, architecture, and interview notes for peers.</p>
+              </li>
+              <li class="vision-item">
+                <div class="vision-item-title">🤝 Creative Projects &amp; Team Collaboration</div>
+                <p class="vision-item-desc">Shipping thoughtful products with cross-functional teams and clean Git workflows.</p>
+              </li>
+              <li class="vision-item">
+                <div class="vision-item-title">🚀 Continuous Technology Growth</div>
+                <p class="vision-item-desc">Exploring emerging frameworks, cloud tooling, and engineering practices daily.</p>
+              </li>
+            </ul>
+          </aside>
+
           <div class="hero-content">
             <span class="badge">
               <span class="status-dot" aria-hidden="true"></span>OPEN TO LARAVEL &amp; FULL-STACK ROLES
             </span>
+
+            <p class="hero-intro-line">// Backend &amp; Full-Stack Web Developer &bull; Kozhikode, Kerala</p>
 
             <h1>
               Hello, I'm <span class="highlight">Nina</span> <span class="hero-wave" aria-hidden="true">👋</span>
@@ -75,10 +84,18 @@
             </h2>
 
             <p class="hero-text">
-              I am a daily learner and passionate Laravel developer focused on building practical,
-              scalable, and user-friendly web applications with modern technologies, OOP
-              principles, API integrations, and Git workflows.
+              I build practical, scalable, and user-friendly web applications with PHP, Laravel,
+              MySQL, REST APIs, and AI integrations. Holding M.Com and PGDCA qualifications and
+              hands-on internship experience at Limenzy Technology (Cyberpark), I also create clear
+              visual study notes to help developers learn modern backend concepts.
             </p>
+
+            <div class="hero-highlights" aria-label="Quick introduction highlights">
+              <span>4-Mo Laravel Internship</span>
+              <span>5+ Web Projects</span>
+              <span>M.Com &bull; PGDCA</span>
+              <span>Gemini AI &amp; APIs</span>
+            </div>
 
             <div class="hero-skills">
               <span>PHP</span>
@@ -94,24 +111,164 @@
 
             <div class="btn-group">
               <a href="#projects" class="btn-coral">Explore Projects</a>
+              <a href="#profile-breakdown" class="btn-outline">View Breakdown</a>
               <a href="#contact" class="btn-outline">Contact Me</a>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <aside class="profile-card" aria-label="Developer profile summary">
-            <div class="profile-card-top">
-              <span>nina.portfolio.php</span>
-              <span>2026</span>
+    <!-- Combined Profile Breakdown Section -->
+    <section id="profile-breakdown" class="block profile-showcase">
+      <div class="wrap">
+        <div class="showcase-shell">
+          <header class="showcase-header">
+            <div>
+              <span class="eyebrow">Overview</span>
+              <h2>Nina &bull; Profile Breakdown</h2>
+              <p class="showcase-sub">Laravel &amp; PHP Web Developer &bull; 2026</p>
             </div>
-            <div><span class="c-key">'developer'</span>   =&gt; <span class="c-str">'Nina'</span>,</div>
-            <div><span class="c-key">'mindset'</span>     =&gt; <span class="c-str">'Daily Learner &amp; Passionate Coder'</span>,</div>
-            <div><span class="c-key">'focus'</span>       =&gt; <span class="c-str">'Laravel &amp; PHP Web Apps'</span>,</div>
-            <div><span class="c-key">'languages'</span>   =&gt; <span class="c-str">['PHP', 'C#', 'Java', 'JS']</span>,</div>
-            <div><span class="c-key">'core_skills'</span> =&gt; <span class="c-str">['OOP', 'API Integration', 'Git']</span>,</div>
-            <div><span class="c-key">'internship'</span>  =&gt; <span class="c-acc">'Limenzy Technology, Cyberpark (Jan – May 2025, 4 mos)'</span>,</div>
-            <div><span class="c-key">'goal'</span>        =&gt; <span class="c-str">'Useful Tech for Future Generations'</span>,</div>
-            <div><span class="c-key">'degrees'</span>     =&gt; <span class="c-str">['M.Com', 'PGDCA']</span>,</div>
-          </aside>
+
+            <div class="showcase-pills" aria-label="Profile highlights">
+              <span>nina.portfolio.php</span>
+              <span>Open to Full-Stack Roles</span>
+              <span>Limenzy Technology, Cyberpark</span>
+            </div>
+          </header>
+
+          <div class="showcase-grid">
+            <article class="code-panel" aria-label="Code and bio summary card">
+              <div class="panel-heading">Code &amp; Bio Summary</div>
+
+              <div class="editor-window">
+                <div class="editor-bar">
+                  <span class="dots" aria-hidden="true">
+                    <i class="dot-red"></i>
+                    <i class="dot-yellow"></i>
+                    <i class="dot-green"></i>
+                  </span>
+                  <span class="editor-file">profile_summary.php</span>
+                </div>
+
+                <pre class="php-array"><code>[
+  <span class="c-key">'developer'</span>   <span class="c-op">=&gt;</span> <span class="c-str">'Nina'</span>,
+  <span class="c-key">'degrees'</span>     <span class="c-op">=&gt;</span> [<span class="c-str">'M.Com'</span>, <span class="c-str">'PGDCA'</span>],
+  <span class="c-key">'internship'</span>  <span class="c-op">=&gt;</span> <span class="c-str">'Limenzy Technology, Cyberpark (Jan - May 2025)'</span>,
+  <span class="c-key">'focus'</span>       <span class="c-op">=&gt;</span> <span class="c-str">'Laravel &amp; PHP Web Apps'</span>,
+  <span class="c-key">'languages'</span>   <span class="c-op">=&gt;</span> [<span class="c-str">'PHP'</span>, <span class="c-str">'JS'</span>, <span class="c-str">'Java'</span>, <span class="c-str">'C#'</span>],
+  <span class="c-key">'core_skills'</span> <span class="c-op">=&gt;</span> [<span class="c-str">'OOP'</span>, <span class="c-str">'API Integration'</span>, <span class="c-str">'Git'</span>],
+  <span class="c-key">'mindset'</span>     <span class="c-op">=&gt;</span> <span class="c-str">'Daily Learner &amp; Passionate Coder'</span>,
+  <span class="c-key">'goal'</span>        <span class="c-op">=&gt;</span> <span class="c-str">'Useful Tech for Future Generations'</span>
+]</code></pre>
+              </div>
+
+              <div class="skill-chips" aria-label="Core stack and qualifications">
+                <span>M.Com</span>
+                <span>PGDCA</span>
+                <span>Laravel</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>REST APIs</span>
+                <span>Git</span>
+              </div>
+            </article>
+
+            <article class="graph-panel" aria-label="Skill and profile visual graph">
+              <div class="panel-heading">Skill &amp; Profile Graph</div>
+
+              <div class="metric-list">
+                <div class="metric-item">
+                  <div class="metric-meta">
+                    <span class="metric-name">Laravel &amp; PHP Web Apps</span>
+                    <span class="metric-tag tag-coral">FOCUS &bull; 90%</span>
+                  </div>
+                  <div class="metric-track">
+                    <div class="metric-fill fill-coral" style="--val: 90%;"></div>
+                  </div>
+                </div>
+
+                <div class="metric-item">
+                  <div class="metric-meta">
+                    <span class="metric-name">OOP &amp; API Integration</span>
+                    <span class="metric-tag tag-teal">CORE &bull; 85%</span>
+                  </div>
+                  <div class="metric-track">
+                    <div class="metric-fill fill-teal" style="--val: 85%;"></div>
+                  </div>
+                </div>
+
+                <div class="metric-item">
+                  <div class="metric-meta">
+                    <span class="metric-name">Git &amp; Dev Workflow</span>
+                    <span class="metric-tag tag-gold">CORE &bull; 80%</span>
+                  </div>
+                  <div class="metric-track">
+                    <div class="metric-fill fill-gold" style="--val: 80%;"></div>
+                  </div>
+                </div>
+
+                <div class="metric-item">
+                  <div class="metric-meta">
+                    <span class="metric-name">Languages (PHP, JS, Java, C#)</span>
+                    <span class="metric-tag tag-plum">LANGS &bull; 75%</span>
+                  </div>
+                  <div class="metric-track">
+                    <div class="metric-fill fill-plum" style="--val: 75%;"></div>
+                  </div>
+                </div>
+
+                <div class="metric-item">
+                  <div class="metric-meta">
+                    <span class="metric-name">Cyberpark Internship</span>
+                    <span class="metric-tag tag-cyan">4 MOS &bull; INTERN</span>
+                  </div>
+                  <div class="slider-track" role="presentation">
+                    <div class="slider-line"></div>
+                    <span class="slider-thumb" style="left: 72%;"></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="radar-wrap">
+                <svg class="radar-chart" viewBox="0 0 260 190" role="img" aria-label="Radar chart for Backend, Database, OOP, APIs, Git, and Frontend">
+                  <defs>
+                    <linearGradient id="coffeeRadarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#ff8a5b" stop-opacity="0.45" />
+                      <stop offset="50%" stop-color="#2ec4b6" stop-opacity="0.35" />
+                      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.4" />
+                    </linearGradient>
+                  </defs>
+
+                  <polygon points="130,36 178,64 178,120 130,148 82,120 82,64" fill="none" stroke="rgba(245,235,224,0.18)" />
+                  <polygon points="130,55 161,73 161,111 130,129 99,111 99,73" fill="none" stroke="rgba(245,235,224,0.12)" />
+
+                  <line x1="130" y1="92" x2="130" y2="36" stroke="rgba(245,235,224,0.16)" />
+                  <line x1="130" y1="92" x2="178" y2="64" stroke="rgba(245,235,224,0.16)" />
+                  <line x1="130" y1="92" x2="178" y2="120" stroke="rgba(245,235,224,0.16)" />
+                  <line x1="130" y1="92" x2="130" y2="148" stroke="rgba(245,235,224,0.16)" />
+                  <line x1="130" y1="92" x2="82" y2="120" stroke="rgba(245,235,224,0.16)" />
+                  <line x1="130" y1="92" x2="82" y2="64" stroke="rgba(245,235,224,0.16)" />
+
+                  <polygon points="130,42 170,69 165,113 130,138 92,114 95,72" fill="url(#coffeeRadarGrad)" stroke="#ddb892" stroke-width="1.8" />
+
+                  <circle cx="130" cy="42" r="3.5" fill="#ff8a5b" />
+                  <circle cx="170" cy="69" r="3.5" fill="#f4b942" />
+                  <circle cx="165" cy="113" r="3.5" fill="#2ec4b6" />
+                  <circle cx="130" cy="138" r="3.5" fill="#38bdf8" />
+                  <circle cx="92" cy="114" r="3.5" fill="#c084fc" />
+                  <circle cx="95" cy="72" r="3.5" fill="#fb7185" />
+
+                  <text x="130" y="22" text-anchor="middle" fill="#f3e7dc" font-size="10">Backend</text>
+                  <text x="186" y="64" text-anchor="start" fill="#f3e7dc" font-size="10">Database</text>
+                  <text x="186" y="125" text-anchor="start" fill="#f3e7dc" font-size="10">OOP</text>
+                  <text x="130" y="166" text-anchor="middle" fill="#f3e7dc" font-size="10">APIs</text>
+                  <text x="74" y="125" text-anchor="end" fill="#f3e7dc" font-size="10">Git</text>
+                  <text x="74" y="64" text-anchor="end" fill="#f3e7dc" font-size="10">Frontend</text>
+                </svg>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -120,7 +277,7 @@
     <section id="about" class="block">
       <div class="wrap">
         <div class="block-surface about-stack">
-          <div class="panel">
+          <div class="panel about-showcase-panel">
             <span class="eyebrow">About Me</span>
             <h2>
               Practical &amp;
@@ -135,17 +292,14 @@
               Git version control.
             </p>
 
-          
-              <div class="about-preview">
-
-                <div class="about-preview">
-  <img
-    src="./images/userfriendly.png"
-    alt="Full-Stack Laravel &amp; AI Architecture Illustration"
-  >
-</div>
-</div>
-            </div>
+            <figure class="about-preview about-preview--hero">
+              <div class="about-frame">
+                <img
+                  src="./images/userfriendly.png"
+                  alt="Full-Stack Laravel &amp; AI Architecture Illustration"
+                >
+              </div>
+            </figure>
           </div>
         </div>
       </div>
@@ -188,12 +342,11 @@
               qualifications.
             </p>
 
-            <div class="poster-frame" style="max-width: 520px; margin: 0 auto;">
+            <div class="poster-frame">
               <img
                 src="./images/portfolioimage.png"
                 alt="Nina - Experience & Education Infographic Poster: Limenzy Technology Cyberpark, Kozhikode, Jan – May 2025, 5+ Projects, M.Com, PGDCA"
                 class="poster-img open-airline-lightbox"
-                style="width: 100%; height: auto; display: block; margin: 0 auto;"
               >
             </div>
           </div>
