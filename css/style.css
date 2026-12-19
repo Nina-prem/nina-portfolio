@@ -151,7 +151,7 @@ body {
   border-radius: 24px;
   padding: clamp(1.8rem, 4vw, 3rem);
   display: grid;
-  grid-template-columns: minmax(300px, 0.88fr) minmax(0, 1.2fr);
+  grid-template-columns: minmax(0, 1.2fr) minmax(300px, 0.88fr);
   gap: 2rem;
   align-items: start;
   box-shadow: 0 20px 50px rgba(38, 27, 21, .09);
@@ -459,7 +459,7 @@ h2 {
 #about .about-preview img {
   width: 100%;
   max-height: 540px;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
   border-radius: 16px;
 }
@@ -513,7 +513,7 @@ h2 {
 .gallery-arrow.next { right: 18px; }
 .gallery-controls { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 18px 5px; }
 .gallery-controls button { background: #fffdfb; border: 1px solid var(--line); color: var(--coffee-dark); font-weight: 600; padding: 9px 15px; border-radius: 8px; cursor: pointer; }
-.gallery-thumbnails { display: flex; gap: 12px; overflow-x: auto; padding: 8px 2px 12px; }
+.gallery-thumbnails { display: flex; gap: 12px; overflow-x: auto; padding: 8px 2px 12px; -webkit-overflow-scrolling: touch; }
 .thumb { flex: 0 0 110px; height: 75px; padding: 0; border: 2px solid transparent; border-radius: 9px; overflow: hidden; background: #ddb892; opacity: .55; cursor: pointer; }
 .thumb img { width: 100%; height: 100%; object-fit: cover; }
 .thumb.active { opacity: 1; border-color: var(--coffee-accent); }
@@ -559,7 +559,7 @@ h2 {
 .profile-showcase .dot-yellow { background: #ffbd2e; }
 .profile-showcase .dot-green { background: #27c93f; }
 .profile-showcase .editor-file { font-family: "JetBrains Mono", monospace; font-size: 0.78rem; color: var(--coffee-muted); }
-.profile-showcase .php-array { margin: 0; padding: 1rem; font-family: "JetBrains Mono", monospace; font-size: 0.8rem; line-height: 1.75; overflow-x: auto; color: var(--coffee-text); }
+.profile-showcase .php-array { margin: 0; padding: 1rem; font-family: "JetBrains Mono", monospace; font-size: 0.8rem; line-height: 1.75; overflow-x: auto; -webkit-overflow-scrolling: touch; color: var(--coffee-text); }
 .profile-showcase .c-key { color: var(--coffee-latte); }
 .profile-showcase .c-op { color: var(--coffee-accent); }
 .profile-showcase .c-str { color: #a7f3d0; }
@@ -595,13 +595,39 @@ h2 {
   html { scroll-padding-top: 112px; }
   .wrap { width: min(100%, 94%); }
   .block { padding: 1.15rem 0; }
-  .block-surface, .hero .hero-box, .profile-showcase .showcase-shell { padding: 1.15rem; border-radius: 18px; }
+  .block-surface,
+  .hero .hero-box,
+  .profile-showcase .showcase-shell { padding: 1.15rem; border-radius: 18px; }
   .nav-inner { padding: 0.55rem 0; gap: 0.45rem; justify-content: center; }
   .nav-menu { justify-content: center; gap: 0.25rem; }
   .nav-menu a { font-size: 0.78rem; padding: 0.38rem 0.6rem; min-height: 36px; display: inline-flex; align-items: center; }
+  .hero { padding: 1.25rem 0 0.9rem; }
   .btn-group { flex-direction: column; }
-  .btn-group .btn-coral, .btn-group .btn-outline { width: 100%; min-height: 44px; }
+  .btn-group .btn-coral,
+  .btn-group .btn-outline { width: 100%; min-height: 44px; }
+  .profile-showcase .showcase-header h2 { font-size: 1.35rem; line-height: 1.25; }
+  .profile-showcase .code-panel,
+  .profile-showcase .graph-panel { padding: 0.95rem; border-radius: 14px; }
+  .profile-showcase .php-array { font-size: 0.72rem; line-height: 1.65; padding: 0.75rem; }
+  .profile-showcase .metric-meta { flex-wrap: wrap; gap: 0.25rem 0.5rem; font-size: 0.78rem; }
+  .profile-showcase .radar-chart { max-width: 240px; }
+  #about .about-showcase-panel { padding: 1.1rem; }
+  #about .about-frame { padding: 0.45rem; border-radius: 14px; }
+  #about .about-preview img { max-height: 300px; border-radius: 11px; }
+  #goal .block-surface { padding: 1.1rem; }
+  .poster-frame { max-width: 100%; padding: 0.4rem; }
+  .projects-grid { grid-template-columns: 1fr; gap: 0.85rem; }
+  .proj-card { padding: 1.05rem; }
+  .gallery-slider { padding: 0.65rem; border-radius: 16px; }
   .main-gallery { height: 235px; }
+  .gallery-overlay { padding: 30px 14px 12px; }
+  .gallery-overlay h3 { font-size: 1.05rem; }
+  .gallery-controls { padding: 0.7rem 0.2rem; }
+  .gallery-controls span { display: none; }
+  .gallery-controls button { min-height: 40px; padding: 0.45rem 0.75rem; font-size: 0.78rem; }
+  .gallery-arrow { width: 36px; height: 36px; font-size: 1.05rem; }
+  .thumb { flex: 0 0 76px; height: 56px; }
+  .gallery-lightbox { padding: 48px 14px; }
   .contact-flex { flex-direction: column; align-items: stretch; }
   .contact-flex .btn-coral { width: 100%; min-height: 44px; }
   .contact-list { flex-direction: column; gap: 0.55rem; }
